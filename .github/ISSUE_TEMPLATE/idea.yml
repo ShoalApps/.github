@@ -1,0 +1,33 @@
+name: Suggest an idea
+description: A new feature, or a better way to do something.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the [roadmap](https://github.com/ShoalApps/shoalapps.github.io/blob/main/ROADMAP.md) and the open issues first. This issue will be public, so leave out sign-ins and personal details.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - Squill
+        - Squill on a computer
+        - Angelfish
+        - Butterflyfish
+        - Shoal
+        - Website or something else
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+      description: Tell us what you're trying to do and what gets in the way now.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: How could it work?
+      description: Optional. Sketches and examples from other apps are welcome.
