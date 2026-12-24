@@ -1,0 +1,66 @@
+name: Report a bug
+description: Something is broken or doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. Please update to the newest build first, in case it's already fixed.
+
+        **This issue will be public.** Don't include passwords, app passwords, sign-in codes, cookies or personal details, and check screenshots and logs for them too.
+
+        Found a security problem? Don't describe it here. Follow the [security policy](https://github.com/ShoalApps/.github/blob/main/SECURITY.md).
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - Squill
+        - Squill on a computer
+        - Angelfish
+        - Butterflyfish
+        - Shoal
+        - Website or something else
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build number
+      description: In Android's Settings, open Apps, choose the app and scroll down to the version. The last number is the build, so 0.1.45 is build 45. If you can't find it, write "not sure".
+      placeholder: "45"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      description: On a computer, give your system instead, such as Windows 11.
+      placeholder: Android 16
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone or tablet
+      placeholder: Pixel 9
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, error messages or how often it happens. Hide anything private first.
