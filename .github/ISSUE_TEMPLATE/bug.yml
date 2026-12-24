@@ -15,11 +15,11 @@ body:
     attributes:
       label: App
       options:
-        - Squill
-        - Squill on a computer
-        - Angelfish
-        - Butterflyfish
-        - Shoal
+        - CuttleNotes
+        - CuttleNotes on a computer
+        - CuttleTube
+        - CuttleFeed
+        - Cuttle Apps
         - Website or something else
     validations:
       required: true
